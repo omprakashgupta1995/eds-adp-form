@@ -1,9 +1,9 @@
 {
   "mappings": [
-    "/content/eds-adp-form/:/"
+    "/content/eds-adp-form:/"
   ],
   "includes": [
-    "content/eds-adp-form/",
+    "content/eds-adp-form",
     "/content/dam/"
   ]
 }
