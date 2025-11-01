@@ -4,6 +4,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/",
     "/content/aem-boilerplate/configuration:/.helix/config.json",
     "/content/aem-boilerplate/metadata:/metadata.json"
@@ -21,6 +22,9 @@
 =======
     "/content/:/"
 >>>>>>> fefd7fd (Update paths.json)
+=======
+    "/:/"
+>>>>>>> 7944858 (Update paths.json)
   ],
   "includes": [
     "/content/",
