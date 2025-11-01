@@ -3,6 +3,7 @@
 <<<<<<< HEAD
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/",
     "/content/aem-boilerplate/configuration:/.helix/config.json",
     "/content/aem-boilerplate/metadata:/metadata.json"
@@ -17,9 +18,12 @@
 =======
     "/content/eds-adp-form:/"
 >>>>>>> 398ca52 (Update paths.json)
+=======
+    "/content/:/"
+>>>>>>> fefd7fd (Update paths.json)
   ],
   "includes": [
-    "content/eds-adp-form",
+    "/content/",
     "/content/dam/"
 >>>>>>> 0d716b6 (Initial commit)
   ]
