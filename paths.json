@@ -2,6 +2,7 @@
   "mappings": [
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     "/content/aem-boilerplate/:/",
     "/content/aem-boilerplate/configuration:/.helix/config.json",
     "/content/aem-boilerplate/metadata:/metadata.json"
@@ -13,9 +14,12 @@
 =======
     "/content/eds-adp-form/:/"
 >>>>>>> db6d9d1 (Update paths.json)
+=======
+    "/content/eds-adp-form:/"
+>>>>>>> 398ca52 (Update paths.json)
   ],
   "includes": [
-    "content/eds-adp-form/",
+    "content/eds-adp-form",
     "/content/dam/"
 >>>>>>> 0d716b6 (Initial commit)
   ]
