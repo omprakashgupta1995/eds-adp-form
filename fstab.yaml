@@ -2,6 +2,7 @@ mountpoints:
   /:
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
     url: "https://author-p130360-e1272151.adobeaemcloud.com/bin/franklin.delivery/adobe-rnd/aem-boilerplate-xwalk/main"
     type: "markup"
     suffix: ".html"
@@ -12,6 +13,9 @@ mountpoints:
 >>>>>>> 77b5f03 (Create fstab.yaml)
 =======
     url: https://author-p48457-e1275402.adobeaemcloud.com/bin/franklin.delivery/omprakashgupta1995/eds-adp-form/main
+=======
+    url: "https://author-p48457-e1275402.adobeaemcloud.com/bin/franklin.delivery/omprakashgupta1995/eds-adp-form/main"
+>>>>>>> 00dbd70 (Update fstab.yaml)
     type: "markup"
     suffix: ".html"
 >>>>>>> 81498ac (Update fstab.yaml)
